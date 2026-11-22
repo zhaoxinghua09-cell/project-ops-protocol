@@ -1,7 +1,7 @@
 {
   "schema": "ai-manifest/v1",
   "repository": "zhaoxinghua09-cell/project-ops-protocol",
-  "role": "规范/投稿仓：加 .well-known/ai.json + README 首屏窄声明",
+  "role": "Protocol repo: lightweight operating protocol for multi-session / multi-agent projects; text-first, tooling optional.",
   "what_it_is": "Lightweight operating protocol for multi-session / multi-agent AI projects: battle map, ledgers, alignment board, relay note, judge-gated publishing. CC BY 4.0.",
   "what_it_is_not": "Not a running commercial service. Not a third-party certification, compliance finding, or regulatory approval.",
   "reproduce": "See the README section \"运行测试 / Running the tests\"; commands are verbatim and require no private network.",
